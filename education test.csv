@@ -1,0 +1,303 @@
+,What is your gender?,"
+Suppose you need to borrow 100,000 Rwf. What is the lower amount to pay back? 105,000 Rwf or 100,000 plus 3% interest?",Suppose you put money in the bank for 2 years and the bank adds 15% per year to your account. Will the bank add more money to your account in the second year than it did in the first year or will it add the same amount of money both years?,"Suppose you have 100,000 Rwf in a savings account and the bank adds 10% per year to the account. How much money would you have in the account after 5 years if you did not remove any money from the account?","Suppose over the next 10 years, the prices of the things you buy double. If your income also doubles, will you be able to buy less than what you can buy today, the same as you can buy today, or more than you can buy today?
+",Suppose you have some money. Is it better to put your money into one business or investment or to put your money into multiple businesses and investments?,Simple interest score,Compound interest awareness score,Compound interest calculation score,Inflation score,Investment score,What is your age group?,Location,What is your highest level of education?
+0,Male,"105,000 Rwf",The same,"Less than 150,000 Rwf",Less,Single business or investment,0,0,0,0,0,18-24 years,Urban,Secondary education
+1,Male,"105,000 Rwf",More,"More than 150,000 Rwf",The same,Multiple businesses or investments,0,1,1,1,1,25-32 years,Urban,Tertiary education
+2,Male,"105,000 Rwf",The same,"More than 150,000 Rwf",Less,Multiple businesses or investments,0,0,1,0,1,25-32 years,Urban,Tertiary education
+3,Male,"100,000 plus 3% interest",More,"Less than 150,000 Rwf",More,Multiple businesses or investments,1,1,0,0,1,25-32 years,Urban,Secondary education
+4,Male,"100,000 plus 3% interest",The same,"More than 150,000 Rwf",More,Single business or investment,1,0,1,0,0,25-32 years,Urban,Tertiary education
+5,Male,"100,000 plus 3% interest",More,"More than 150,000 Rwf",The same,Multiple businesses or investments,1,1,1,1,1,18-24 years,Urban,Secondary education
+6,Male,"100,000 plus 3% interest",More,"More than 150,000 Rwf",The same,Multiple businesses or investments,1,1,1,1,1,18-24 years,Urban,Tertiary education
+7,Male,"100,000 plus 3% interest",More,"More than 150,000 Rwf",I don’t know,I don’t know,1,1,1,0,0,18-24 years,Urban,Secondary education
+8,Male,"105,000 Rwf",More,"More than 150,000 Rwf",Less,Multiple businesses or investments,0,1,1,0,1,25-32 years,Rural,Tertiary education
+9,Male,"100,000 plus 3% interest",More,"More than 150,000 Rwf",Less,Single business or investment,1,1,1,0,0,18-24 years,Urban,Tertiary education
+10,Female,Skip,Skip,Skip,The same,Multiple businesses or investments,0,0,0,1,1,18-24 years,Urban,Tertiary education
+11,Male,"100,000 plus 3% interest",More,"More than 150,000 Rwf",The same,Single business or investment,1,1,1,1,0,18-24 years,Urban,Tertiary education
+12,Female,"100,000 plus 3% interest",More,"More than 150,000 Rwf",The same,Single business or investment,1,1,1,1,0,25-32 years,Urban,Tertiary education
+13,Female,"100,000 plus 3% interest",More,"More than 150,000 Rwf",The same,Multiple businesses or investments,1,1,1,1,1,18-24 years,Rural,Tertiary education
+14,Male,"100,000 plus 3% interest",More,"More than 150,000 Rwf",More,Multiple businesses or investments,1,1,1,0,1,18-24 years,Urban,Secondary education
+15,Male,"100,000 plus 3% interest",More,"More than 150,000 Rwf",The same,Multiple businesses or investments,1,1,1,1,1,25-32 years,Urban,Tertiary education
+16,Male,"100,000 plus 3% interest",More,"Less than 150,000 Rwf",The same,Multiple businesses or investments,1,1,0,1,1,25-32 years,Urban,Tertiary education
+17,Female,"100,000 plus 3% interest",The same,"More than 150,000 Rwf",The same,Multiple businesses or investments,1,0,1,1,1,18-24 years,Rural,Tertiary education
+18,Male,"105,000 Rwf",More,"More than 150,000 Rwf",The same,Single business or investment,0,1,1,1,0,25-32 years,Urban,Tertiary education
+19,Male,"100,000 plus 3% interest",More,"More than 150,000 Rwf",The same,Multiple businesses or investments,1,1,1,1,1,25-32 years,Urban,Tertiary education
+20,Female,"105,000 Rwf",More,"More than 150,000 Rwf",Less,Skip,0,1,1,0,0,25-32 years,Urban,Secondary education
+21,Male,"100,000 plus 3% interest",The same,"More than 150,000 Rwf",The same,Single business or investment,1,0,1,1,0,25-32 years,Rural,Secondary education
+22,Male,"100,000 plus 3% interest",More,"More than 150,000 Rwf",Less,Multiple businesses or investments,1,1,1,0,1,25-32 years,Urban,Tertiary education
+23,Male,"100,000 plus 3% interest",More,"More than 150,000 Rwf",Less,Multiple businesses or investments,1,1,1,0,1,18-24 years,Rural,Secondary education
+24,Male,I don’t know,The same,"More than 150,000 Rwf",The same,Multiple businesses or investments,0,0,1,1,1,25-32 years,Urban,Tertiary education
+25,Male,"100,000 plus 3% interest",More,"Less than 150,000 Rwf",Less,Multiple businesses or investments,1,1,0,0,1,25-32 years,Urban,Tertiary education
+26,Female,"100,000 plus 3% interest",More,"More than 150,000 Rwf",Less,Single business or investment,1,1,1,0,0,25-32 years,Urban,Secondary education
+27,Female,"100,000 plus 3% interest",More,"More than 150,000 Rwf",The same,Single business or investment,1,1,1,1,0,25-32 years,Urban,Tertiary education
+28,Male,"100,000 plus 3% interest",More,"More than 150,000 Rwf",Less,Single business or investment,1,1,1,0,0,25-32 years,Urban,Tertiary education
+29,Male,"100,000 plus 3% interest",More,"More than 150,000 Rwf",The same,Multiple businesses or investments,1,1,1,1,1,25-32 years,Urban,Tertiary education
+30,Male,"105,000 Rwf",More,"More than 150,000 Rwf",Less,Single business or investment,0,1,1,0,0,25-32 years,Rural,Tertiary education
+31,Male,"100,000 plus 3% interest",More,"More than 150,000 Rwf",The same,Multiple businesses or investments,1,1,1,1,1,25-32 years,Urban,Tertiary education
+32,Male,"100,000 plus 3% interest",More,"More than 150,000 Rwf",Less,Single business or investment,1,1,1,0,0,25-32 years,Rural,Tertiary education
+33,Male,"100,000 plus 3% interest",More,"More than 150,000 Rwf",The same,Single business or investment,1,1,1,1,0,18-24 years,Urban,Tertiary education
+34,Female,"100,000 plus 3% interest",More,"More than 150,000 Rwf",The same,Multiple businesses or investments,1,1,1,1,1,18-24 years,Urban,Secondary education
+35,Male,"100,000 plus 3% interest",More,"Less than 150,000 Rwf",More,Multiple businesses or investments,1,1,0,0,1,25-32 years,Urban,Secondary education
+36,Male,"100,000 plus 3% interest",More,"More than 150,000 Rwf",The same,Multiple businesses or investments,1,1,1,1,1,25-32 years,Urban,Tertiary education
+37,Female,"100,000 plus 3% interest",More,"More than 150,000 Rwf",More,Single business or investment,1,1,1,0,0,25-32 years,Urban,Secondary education
+38,Male,I don’t know,More,"Less than 150,000 Rwf",Less,Multiple businesses or investments,0,1,0,0,1,25-32 years,Urban,Tertiary education
+39,Male,"100,000 plus 3% interest",More,"More than 150,000 Rwf",The same,Multiple businesses or investments,1,1,1,1,1,25-32 years,Urban,Tertiary education
+40,Female,"100,000 plus 3% interest",More,"More than 150,000 Rwf",The same,Multiple businesses or investments,1,1,1,1,1,18-24 years,Urban,Tertiary education
+41,Female,I don’t know,I don’t know,I don’t know,Less,I don’t know,0,0,0,0,0,25-32 years,Urban,Secondary education
+42,Female,"100,000 plus 3% interest",More,"More than 150,000 Rwf",I don’t know,Multiple businesses or investments,1,1,1,0,1,18-24 years,Urban,Tertiary education
+43,Female,"100,000 plus 3% interest",The same,"More than 150,000 Rwf",The same,Single business or investment,1,0,1,1,0,18-24 years,Urban,Secondary education
+44,Female,"100,000 plus 3% interest",The same,"More than 150,000 Rwf",The same,Single business or investment,1,0,1,1,0,18-24 years,Urban,Secondary education
+45,Female,"105,000 Rwf",The same,"More than 150,000 Rwf",Less,Single business or investment,0,0,1,0,0,18-24 years,Rural,Secondary education
+46,Female,I don’t know,The same,"Less than 150,000 Rwf",More,Single business or investment,0,0,0,0,0,18-24 years,Urban,Tertiary education
+47,Female,"105,000 Rwf",More,"More than 150,000 Rwf",The same,Single business or investment,0,1,1,1,0,18-24 years,Rural,Tertiary education
+48,Female,"100,000 plus 3% interest",The same,"More than 150,000 Rwf",More,Single business or investment,1,0,1,0,0,18-24 years,Urban,Secondary education
+49,Female,"100,000 plus 3% interest",More,"More than 150,000 Rwf",The same,Single business or investment,1,1,1,1,0,25-32 years,Urban,Secondary education
+50,Female,"105,000 Rwf",The same,"More than 150,000 Rwf",I don’t know,Single business or investment,0,0,1,0,0,18-24 years,Urban,Secondary education
+51,Male,"100,000 plus 3% interest",More,"More than 150,000 Rwf",The same,Multiple businesses or investments,1,1,1,1,1,18-24 years,Urban,Secondary education
+52,Male,"100,000 plus 3% interest",More,"More than 150,000 Rwf",The same,Multiple businesses or investments,1,1,1,1,1,25-32 years,Urban,Tertiary education
+53,Male,"105,000 Rwf",More,"More than 150,000 Rwf",Less,Multiple businesses or investments,0,1,1,0,1,18-24 years,Urban,Tertiary education
+54,Female,"105,000 Rwf",More,"More than 150,000 Rwf",More,Multiple businesses or investments,0,1,1,0,1,25-32 years,Urban,Tertiary education
+55,Male,"100,000 plus 3% interest",The same,"More than 150,000 Rwf",More,Single business or investment,1,0,1,0,0,18-24 years,Urban,Secondary education
+56,Male,"105,000 Rwf",More,Skip,I don’t know,Multiple businesses or investments,0,1,0,0,1,25-32 years,Urban,Secondary education
+57,Female,"100,000 plus 3% interest",More,"More than 150,000 Rwf",The same,Single business or investment,1,1,1,1,0,18-24 years,Urban,Tertiary education
+58,Male,"100,000 plus 3% interest",The same,"More than 150,000 Rwf",The same,Single business or investment,1,0,1,1,0,18-24 years,Urban,Secondary education
+59,Male,"100,000 plus 3% interest",Skip,Skip,Skip,Skip,1,0,0,0,0,25-32 years,Urban,Primary/no formal education
+60,Male,"105,000 Rwf",More,"More than 150,000 Rwf",The same,Multiple businesses or investments,0,1,1,1,1,18-24 years,Rural,Secondary education
+61,Female,"100,000 plus 3% interest",The same,"More than 150,000 Rwf",The same,Single business or investment,1,0,1,1,0,18-24 years,Urban,Secondary education
+62,Male,"100,000 plus 3% interest",More,"More than 150,000 Rwf",Less,Single business or investment,1,1,1,0,0,18-24 years,Urban,Tertiary education
+63,Female,"105,000 Rwf",More,"More than 150,000 Rwf",The same,Multiple businesses or investments,0,1,1,1,1,18-24 years,Urban,Secondary education
+64,Male,"105,000 Rwf",I don’t know,"More than 150,000 Rwf",I don’t know,I don’t know,0,0,1,0,0,18-24 years,Urban,Secondary education
+65,Female,"105,000 Rwf",More,"More than 150,000 Rwf",The same,Single business or investment,0,1,1,1,0,25-32 years,Urban,Secondary education
+66,Male,"105,000 Rwf",More,"More than 150,000 Rwf",The same,Multiple businesses or investments,0,1,1,1,1,18-24 years,Urban,Secondary education
+67,Male,Skip,Skip,Skip,Skip,Skip,0,0,0,0,0,25-32 years,Urban,Primary/no formal education
+68,Male,"100,000 plus 3% interest",More,"More than 150,000 Rwf",The same,Multiple businesses or investments,1,1,1,1,1,25-32 years,Urban,Secondary education
+69,Female,I don’t know,The same,"More than 150,000 Rwf",More,Multiple businesses or investments,0,0,1,0,1,18-24 years,Rural,Secondary education
+70,Male,I don’t know,Skip,Skip,Skip,Skip,0,0,0,0,0,25-32 years,Urban,Secondary education
+71,Male,I don’t know,More,"Less than 150,000 Rwf",Less,Multiple businesses or investments,0,1,0,0,1,18-24 years,Urban,Secondary education
+72,Male,"100,000 plus 3% interest",More,"More than 150,000 Rwf",Less,Single business or investment,1,1,1,0,0,25-32 years,Urban,Secondary education
+73,Male,"105,000 Rwf",More,"More than 150,000 Rwf",More,Multiple businesses or investments,0,1,1,0,1,18-24 years,Rural,Tertiary education
+74,Male,"100,000 plus 3% interest",More,"More than 150,000 Rwf",Less,Single business or investment,1,1,1,0,0,18-24 years,Urban,Secondary education
+75,Male,"100,000 plus 3% interest",More,I don’t know,More,Multiple businesses or investments,1,1,0,0,1,25-32 years,Urban,Secondary education
+76,Male,"100,000 plus 3% interest",The same,"More than 150,000 Rwf",The same,Multiple businesses or investments,1,0,1,1,1,18-24 years,Rural,Tertiary education
+77,Male,"100,000 plus 3% interest",More,"More than 150,000 Rwf",The same,Single business or investment,1,1,1,1,0,25-32 years,Urban,Tertiary education
+78,Female,"105,000 Rwf",The same,"More than 150,000 Rwf",The same,Single business or investment,0,0,1,1,0,18-24 years,Urban,Secondary education
+79,Male,"100,000 plus 3% interest",More,"Less than 150,000 Rwf",More,Multiple businesses or investments,1,1,0,0,1,18-24 years,Urban,Secondary education
+80,Female,"105,000 Rwf",The same,"More than 150,000 Rwf",More,Multiple businesses or investments,0,0,1,0,1,18-24 years,Urban,Secondary education
+81,Female,"100,000 plus 3% interest",More,"Less than 150,000 Rwf",The same,Multiple businesses or investments,1,1,0,1,1,25-32 years,Rural,Secondary education
+82,Female,"100,000 plus 3% interest",More,Skip,The same,Single business or investment,1,1,0,1,0,25-32 years,Urban,Tertiary education
+83,Male,"105,000 Rwf",More,"More than 150,000 Rwf",More,Single business or investment,0,1,1,0,0,25-32 years,Urban,Primary/no formal education
+84,Male,"100,000 plus 3% interest",The same,"More than 150,000 Rwf",More,Multiple businesses or investments,1,0,1,0,1,18-24 years,Rural,Tertiary education
+85,Male,"105,000 Rwf",More,"More than 150,000 Rwf",The same,Multiple businesses or investments,0,1,1,1,1,18-24 years,Urban,Secondary education
+86,Male,"100,000 plus 3% interest",More,"More than 150,000 Rwf",Less,Single business or investment,1,1,1,0,0,18-24 years,Urban,Secondary education
+87,Male,"100,000 plus 3% interest",The same,"More than 150,000 Rwf",More,Multiple businesses or investments,1,0,1,0,1,18-24 years,Rural,Secondary education
+88,Female,"100,000 plus 3% interest",More,"More than 150,000 Rwf",More,Single business or investment,1,1,1,0,0,18-24 years,Urban,Tertiary education
+89,Male,"100,000 plus 3% interest",More,"More than 150,000 Rwf",The same,Multiple businesses or investments,1,1,1,1,1,18-24 years,Urban,Tertiary education
+90,Male,"100,000 plus 3% interest",The same,"More than 150,000 Rwf",The same,Multiple businesses or investments,1,0,1,1,1,18-24 years,Rural,Tertiary education
+91,Male,"100,000 plus 3% interest",More,"More than 150,000 Rwf",The same,Multiple businesses or investments,1,1,1,1,1,25-32 years,Urban,Secondary education
+92,Male,"100,000 plus 3% interest",More,"Less than 150,000 Rwf",Less,Multiple businesses or investments,1,1,0,0,1,18-24 years,Rural,Tertiary education
+93,Male,"105,000 Rwf",More,"More than 150,000 Rwf",The same,Multiple businesses or investments,0,1,1,1,1,25-32 years,Urban,Tertiary education
+94,Male,"100,000 plus 3% interest",The same,"More than 150,000 Rwf",The same,Multiple businesses or investments,1,0,1,1,1,25-32 years,Rural,Secondary education
+95,Male,"100,000 plus 3% interest",The same,"More than 150,000 Rwf",The same,Multiple businesses or investments,1,0,1,1,1,18-24 years,Urban,Tertiary education
+96,Male,"100,000 plus 3% interest",The same,"More than 150,000 Rwf",The same,Multiple businesses or investments,1,0,1,1,1,18-24 years,Rural,Secondary education
+97,Male,"100,000 plus 3% interest",The same,"More than 150,000 Rwf",Skip,Single business or investment,1,0,1,0,0,18-24 years,Rural,Tertiary education
+98,Female,"105,000 Rwf",More,"More than 150,000 Rwf",More,Multiple businesses or investments,0,1,1,0,1,18-24 years,Rural,Secondary education
+99,Female,"105,000 Rwf",More,"More than 150,000 Rwf",Less,Single business or investment,0,1,1,0,0,25-32 years,Rural,Secondary education
+100,Male,"100,000 plus 3% interest",More,"More than 150,000 Rwf",The same,Single business or investment,1,1,1,1,0,25-32 years,Urban,Tertiary education
+101,Male,"100,000 plus 3% interest",More,"More than 150,000 Rwf",The same,Single business or investment,1,1,1,1,0,25-32 years,Rural,Secondary education
+102,Female,"105,000 Rwf",The same,"More than 150,000 Rwf",Less,Multiple businesses or investments,0,0,1,0,1,18-24 years,Rural,Secondary education
+103,Male,"100,000 plus 3% interest",More,"More than 150,000 Rwf",The same,Multiple businesses or investments,1,1,1,1,1,18-24 years,Rural,Secondary education
+104,Male,"100,000 plus 3% interest",More,"More than 150,000 Rwf",The same,Multiple businesses or investments,1,1,1,1,1,18-24 years,Rural,Secondary education
+105,Female,"100,000 plus 3% interest",More,"More than 150,000 Rwf",Less,Multiple businesses or investments,1,1,1,0,1,25-32 years,Rural,Tertiary education
+106,Female,"100,000 plus 3% interest",The same,"More than 150,000 Rwf",The same,Multiple businesses or investments,1,0,1,1,1,18-24 years,Rural,Tertiary education
+107,Male,"100,000 plus 3% interest",More,"Less than 150,000 Rwf",The same,Single business or investment,1,1,0,1,0,25-32 years,Rural,Tertiary education
+108,Female,"100,000 plus 3% interest",More,"More than 150,000 Rwf",Less,Single business or investment,1,1,1,0,0,25-32 years,Urban,Tertiary education
+109,Male,"100,000 plus 3% interest",More,"Less than 150,000 Rwf",The same,Single business or investment,1,1,0,1,0,25-32 years,Urban,Tertiary education
+110,Male,"100,000 plus 3% interest",The same,"Less than 150,000 Rwf",The same,Multiple businesses or investments,1,0,0,1,1,25-32 years,Urban,Tertiary education
+111,Female,"105,000 Rwf",The same,"More than 150,000 Rwf",The same,Multiple businesses or investments,0,0,1,1,1,25-32 years,Urban,Secondary education
+112,Male,"105,000 Rwf",The same,"More than 150,000 Rwf",The same,Multiple businesses or investments,0,0,1,1,1,18-24 years,Urban,Tertiary education
+113,Female,"100,000 plus 3% interest",The same,"Less than 150,000 Rwf",Less,Single business or investment,1,0,0,0,0,25-32 years,Urban,Secondary education
+114,Female,"105,000 Rwf",More,"More than 150,000 Rwf",The same,Multiple businesses or investments,0,1,1,1,1,25-32 years,Rural,Tertiary education
+115,Male,"100,000 plus 3% interest",More,"More than 150,000 Rwf",The same,Multiple businesses or investments,1,1,1,1,1,18-24 years,Rural,Tertiary education
+116,Male,"100,000 plus 3% interest",More,"More than 150,000 Rwf",More,Multiple businesses or investments,1,1,1,0,1,18-24 years,Urban,Tertiary education
+117,Male,"100,000 plus 3% interest",More,"Less than 150,000 Rwf",The same,Multiple businesses or investments,1,1,0,1,1,18-24 years,Urban,Tertiary education
+118,Male,"100,000 plus 3% interest",More,"More than 150,000 Rwf",More,Multiple businesses or investments,1,1,1,0,1,18-24 years,Rural,Secondary education
+119,Male,"100,000 plus 3% interest",More,"More than 150,000 Rwf",The same,Multiple businesses or investments,1,1,1,1,1,25-32 years,Rural,Tertiary education
+120,Female,"100,000 plus 3% interest",The same,"Less than 150,000 Rwf",The same,Multiple businesses or investments,1,0,0,1,1,18-24 years,Rural,Secondary education
+121,Female,"105,000 Rwf",More,"More than 150,000 Rwf",More,Multiple businesses or investments,0,1,1,0,1,25-32 years,Rural,Secondary education
+122,Male,"100,000 plus 3% interest",The same,"More than 150,000 Rwf",I don’t know,Single business or investment,1,0,1,0,0,25-32 years,Urban,Tertiary education
+123,Male,"100,000 plus 3% interest",More,"More than 150,000 Rwf",The same,Multiple businesses or investments,1,1,1,1,1,25-32 years,Urban,Tertiary education
+124,Male,"100,000 plus 3% interest",More,"More than 150,000 Rwf",Less,Single business or investment,1,1,1,0,0,25-32 years,Urban,Secondary education
+125,Female,"100,000 plus 3% interest",More,"More than 150,000 Rwf",The same,Multiple businesses or investments,1,1,1,1,1,25-32 years,Urban,Secondary education
+126,Female,"100,000 plus 3% interest",More,"More than 150,000 Rwf",The same,Multiple businesses or investments,1,1,1,1,1,25-32 years,Urban,Tertiary education
+127,Male,I don’t know,More,"Less than 150,000 Rwf",The same,Multiple businesses or investments,0,1,0,1,1,18-24 years,Urban,Tertiary education
+128,Male,"105,000 Rwf",More,"More than 150,000 Rwf",The same,Multiple businesses or investments,0,1,1,1,1,25-32 years,Rural,Secondary education
+129,Male,"105,000 Rwf",More,"Less than 150,000 Rwf",More,Single business or investment,0,1,0,0,0,18-24 years,Urban,Secondary education
+130,Female,I don’t know,I don’t know,I don’t know,I don’t know,Multiple businesses or investments,0,0,0,0,1,25-32 years,Urban,Secondary education
+131,Female,Skip,Skip,"More than 150,000 Rwf",The same,Single business or investment,0,0,1,1,0,18-24 years,Urban,Secondary education
+132,Female,I don’t know,The same,"Less than 150,000 Rwf",Less,Multiple businesses or investments,0,0,0,0,1,25-32 years,Urban,Secondary education
+133,Male,"105,000 Rwf",More,"More than 150,000 Rwf",More,Multiple businesses or investments,0,1,1,0,1,18-24 years,Rural,Secondary education
+134,Female,"100,000 plus 3% interest",Skip,Skip,Skip,I don’t know,1,0,0,0,0,25-32 years,Urban,Secondary education
+135,Female,I don’t know,Skip,I don’t know,Less,Single business or investment,0,0,0,0,0,18-24 years,Urban,Primary/no formal education
+136,Male,"100,000 plus 3% interest",More,"More than 150,000 Rwf",The same,Single business or investment,1,1,1,1,0,18-24 years,Rural,Secondary education
+137,Female,"105,000 Rwf",The same,"More than 150,000 Rwf",The same,Single business or investment,0,0,1,1,0,18-24 years,Urban,Secondary education
+138,Female,"100,000 plus 3% interest",The same,"Less than 150,000 Rwf",The same,Multiple businesses or investments,1,0,0,1,1,18-24 years,Urban,Secondary education
+139,Female,"100,000 plus 3% interest",The same,"Less than 150,000 Rwf",The same,I don’t know,1,0,0,1,0,25-32 years,Urban,Secondary education
+140,Male,"105,000 Rwf",More,"More than 150,000 Rwf",Less,Multiple businesses or investments,0,1,1,0,1,25-32 years,Urban,Secondary education
+141,Female,I don’t know,I don’t know,I don’t know,I don’t know,Single business or investment,0,0,0,0,0,25-32 years,Rural,Primary/no formal education
+142,Female,"100,000 plus 3% interest",The same,"More than 150,000 Rwf",The same,Single business or investment,1,0,1,1,0,25-32 years,Urban,Secondary education
+143,Female,"100,000 plus 3% interest",More,"More than 150,000 Rwf",The same,Multiple businesses or investments,1,1,1,1,1,25-32 years,Urban,Secondary education
+144,Male,"100,000 plus 3% interest",More,"More than 150,000 Rwf",Less,Multiple businesses or investments,1,1,1,0,1,18-24 years,Urban,Secondary education
+145,Male,"100,000 plus 3% interest",The same,"More than 150,000 Rwf",The same,Single business or investment,1,0,1,1,0,25-32 years,Rural,Tertiary education
+146,Male,"100,000 plus 3% interest",More,"More than 150,000 Rwf",The same,Multiple businesses or investments,1,1,1,1,1,25-32 years,Rural,Secondary education
+147,Female,"100,000 plus 3% interest",More,"More than 150,000 Rwf",The same,Multiple businesses or investments,1,1,1,1,1,25-32 years,Urban,Secondary education
+148,Female,"105,000 Rwf",More,Skip,The same,Multiple businesses or investments,0,1,0,1,1,18-24 years,Rural,Secondary education
+149,Female,"100,000 plus 3% interest",More,"More than 150,000 Rwf",The same,Multiple businesses or investments,1,1,1,1,1,25-32 years,Rural,Primary/no formal education
+150,Male,"100,000 plus 3% interest",More,"More than 150,000 Rwf",The same,Multiple businesses or investments,1,1,1,1,1,25-32 years,Rural,Tertiary education
+151,Male,"100,000 plus 3% interest",More,"More than 150,000 Rwf",The same,Multiple businesses or investments,1,1,1,1,1,25-32 years,Rural,Tertiary education
+152,Female,"100,000 plus 3% interest",The same,"More than 150,000 Rwf",The same,Multiple businesses or investments,1,0,1,1,1,18-24 years,Urban,Secondary education
+153,Female,"105,000 Rwf",The same,"More than 150,000 Rwf",The same,Multiple businesses or investments,0,0,1,1,1,18-24 years,Urban,Secondary education
+154,Female,"105,000 Rwf",The same,I don’t know,More,Multiple businesses or investments,0,0,0,0,1,18-24 years,Rural,Secondary education
+155,Male,"100,000 plus 3% interest",More,"More than 150,000 Rwf",Less,Multiple businesses or investments,1,1,1,0,1,25-32 years,Urban,Tertiary education
+156,Male,"100,000 plus 3% interest",More,"More than 150,000 Rwf",The same,Single business or investment,1,1,1,1,0,18-24 years,Urban,Secondary education
+157,Female,"100,000 plus 3% interest",More,"More than 150,000 Rwf",The same,Multiple businesses or investments,1,1,1,1,1,25-32 years,Urban,Primary/no formal education
+158,Male,"100,000 plus 3% interest",More,"More than 150,000 Rwf",The same,Multiple businesses or investments,1,1,1,1,1,25-32 years,Rural,Tertiary education
+159,Female,"100,000 plus 3% interest",More,"More than 150,000 Rwf",Less,Multiple businesses or investments,1,1,1,0,1,18-24 years,Urban,Secondary education
+160,Female,"100,000 plus 3% interest",The same,"More than 150,000 Rwf",The same,Multiple businesses or investments,1,0,1,1,1,25-32 years,Urban,Primary/no formal education
+161,Male,"105,000 Rwf",More,Skip,The same,Single business or investment,0,1,0,1,0,25-32 years,Urban,Secondary education
+162,Female,"100,000 plus 3% interest",The same,"More than 150,000 Rwf",Less,Multiple businesses or investments,1,0,1,0,1,18-24 years,Rural,Secondary education
+163,Female,"100,000 plus 3% interest",More,"More than 150,000 Rwf",More,Single business or investment,1,1,1,0,0,18-24 years,Urban,Secondary education
+164,Female,"100,000 plus 3% interest",More,"More than 150,000 Rwf",More,Single business or investment,1,1,1,0,0,18-24 years,Rural,Secondary education
+165,Female,"100,000 plus 3% interest",More,"More than 150,000 Rwf",The same,Single business or investment,1,1,1,1,0,18-24 years,Rural,Secondary education
+166,Male,I don’t know,More,"Less than 150,000 Rwf",Skip,Multiple businesses or investments,0,1,0,0,1,25-32 years,Rural,Tertiary education
+167,Female,Skip,More,"More than 150,000 Rwf",More,Skip,0,1,1,0,0,18-24 years,Rural,Tertiary education
+168,Female,"100,000 plus 3% interest",More,"More than 150,000 Rwf",More,Multiple businesses or investments,1,1,1,0,1,18-24 years,Urban,Secondary education
+169,Female,Skip,I don’t know,Skip,The same,Single business or investment,0,0,0,1,0,18-24 years,Urban,Secondary education
+170,Male,"100,000 plus 3% interest",The same,"Less than 150,000 Rwf",The same,Multiple businesses or investments,1,0,0,1,1,25-32 years,Urban,Tertiary education
+171,Female,"100,000 plus 3% interest",The same,"More than 150,000 Rwf",The same,Multiple businesses or investments,1,0,1,1,1,25-32 years,Rural,Tertiary education
+172,Female,"100,000 plus 3% interest",The same,"More than 150,000 Rwf",The same,Multiple businesses or investments,1,0,1,1,1,25-32 years,Rural,Secondary education
+173,Female,"100,000 plus 3% interest",More,"More than 150,000 Rwf",The same,Multiple businesses or investments,1,1,1,1,1,18-24 years,Rural,Secondary education
+174,Male,"100,000 plus 3% interest",More,"Less than 150,000 Rwf",More,I don’t know,1,1,0,0,0,25-32 years,Rural,Tertiary education
+175,Male,"105,000 Rwf",More,"More than 150,000 Rwf",Less,Single business or investment,0,1,1,0,0,25-32 years,Urban,Tertiary education
+176,Male,"100,000 plus 3% interest",The same,"More than 150,000 Rwf",More,Single business or investment,1,0,1,0,0,18-24 years,Urban,Secondary education
+177,Female,"100,000 plus 3% interest",More,"Less than 150,000 Rwf",The same,Multiple businesses or investments,1,1,0,1,1,25-32 years,Urban,Secondary education
+178,Male,"105,000 Rwf",The same,"More than 150,000 Rwf",The same,Multiple businesses or investments,0,0,1,1,1,18-24 years,Urban,Secondary education
+179,Female,"105,000 Rwf",The same,"More than 150,000 Rwf",The same,Multiple businesses or investments,0,0,1,1,1,25-32 years,Urban,Secondary education
+180,Male,"100,000 plus 3% interest",The same,"Less than 150,000 Rwf",The same,Multiple businesses or investments,1,0,0,1,1,25-32 years,Urban,Tertiary education
+181,Female,"105,000 Rwf",More,"More than 150,000 Rwf",The same,Multiple businesses or investments,0,1,1,1,1,25-32 years,Rural,Primary/no formal education
+182,Male,"100,000 plus 3% interest",The same,"More than 150,000 Rwf",The same,Multiple businesses or investments,1,0,1,1,1,18-24 years,Rural,Tertiary education
+183,Female,"100,000 plus 3% interest",More,"More than 150,000 Rwf",More,Multiple businesses or investments,1,1,1,0,1,25-32 years,Urban,Secondary education
+184,Male,"105,000 Rwf",More,"More than 150,000 Rwf",The same,Multiple businesses or investments,0,1,1,1,1,25-32 years,Urban,Primary/no formal education
+185,Female,"105,000 Rwf",More,"More than 150,000 Rwf",The same,Multiple businesses or investments,0,1,1,1,1,25-32 years,Urban,Primary/no formal education
+186,Male,"105,000 Rwf",More,"More than 150,000 Rwf",The same,Multiple businesses or investments,0,1,1,1,1,25-32 years,Urban,Secondary education
+187,Male,"105,000 Rwf",More,"More than 150,000 Rwf",The same,Multiple businesses or investments,0,1,1,1,1,25-32 years,Urban,Secondary education
+188,Female,I don’t know,More,"More than 150,000 Rwf",More,I don’t know,0,1,1,0,0,18-24 years,Rural,Primary/no formal education
+189,Male,"105,000 Rwf",More,"More than 150,000 Rwf",The same,Multiple businesses or investments,0,1,1,1,1,18-24 years,Urban,Tertiary education
+190,Male,"100,000 plus 3% interest",More,"More than 150,000 Rwf",The same,Multiple businesses or investments,1,1,1,1,1,18-24 years,Rural,Secondary education
+191,Female,"105,000 Rwf",The same,"Less than 150,000 Rwf",Less,Single business or investment,0,0,0,0,0,18-24 years,Urban,Secondary education
+192,Female,I don’t know,More,I don’t know,I don’t know,Single business or investment,0,1,0,0,0,18-24 years,Urban,Primary/no formal education
+193,Male,"105,000 Rwf",More,I don’t know,Less,Multiple businesses or investments,0,1,0,0,1,18-24 years,Rural,Secondary education
+194,Female,"105,000 Rwf",The same,"More than 150,000 Rwf",The same,Single business or investment,0,0,1,1,0,18-24 years,Urban,Secondary education
+195,Male,"100,000 plus 3% interest",More,"More than 150,000 Rwf",Less,Single business or investment,1,1,1,0,0,25-32 years,Urban,Tertiary education
+196,Female,"100,000 plus 3% interest",More,"Less than 150,000 Rwf",More,Multiple businesses or investments,1,1,0,0,1,25-32 years,Urban,Primary/no formal education
+197,Male,"100,000 plus 3% interest",More,I don’t know,The same,Multiple businesses or investments,1,1,0,1,1,18-24 years,Urban,Secondary education
+198,Male,Skip,More,"More than 150,000 Rwf",More,Skip,0,1,1,0,0,18-24 years,Rural,Tertiary education
+199,Male,"100,000 plus 3% interest",The same,"Less than 150,000 Rwf",The same,Multiple businesses or investments,1,0,0,1,1,18-24 years,Urban,Secondary education
+200,Male,"105,000 Rwf",More,I don’t know,The same,Multiple businesses or investments,0,1,0,1,1,25-32 years,Urban,Secondary education
+201,Male,"100,000 plus 3% interest",The same,"Less than 150,000 Rwf",The same,Multiple businesses or investments,1,0,0,1,1,25-32 years,Urban,Tertiary education
+202,Male,"105,000 Rwf",More,I don’t know,The same,Multiple businesses or investments,0,1,0,1,1,25-32 years,Urban,Secondary education
+203,Male,"105,000 Rwf",More,"More than 150,000 Rwf",The same,Multiple businesses or investments,0,1,1,1,1,18-24 years,Urban,Secondary education
+204,Female,"105,000 Rwf",More,"More than 150,000 Rwf",More,Multiple businesses or investments,0,1,1,0,1,25-32 years,Rural,Primary/no formal education
+205,Male,"100,000 plus 3% interest",The same,"Less than 150,000 Rwf",The same,Multiple businesses or investments,1,0,0,1,1,18-24 years,Urban,Primary/no formal education
+206,Male,"100,000 plus 3% interest",The same,"Less than 150,000 Rwf",The same,Multiple businesses or investments,1,0,0,1,1,18-24 years,Urban,Tertiary education
+207,Male,"105,000 Rwf",More,"More than 150,000 Rwf",The same,Single business or investment,0,1,1,1,0,18-24 years,Urban,Secondary education
+208,Male,"100,000 plus 3% interest",The same,"More than 150,000 Rwf",The same,Multiple businesses or investments,1,0,1,1,1,18-24 years,Urban,Primary/no formal education
+209,Male,"105,000 Rwf",More,"Less than 150,000 Rwf",More,Single business or investment,0,1,0,0,0,18-24 years,Urban,Primary/no formal education
+210,Male,"100,000 plus 3% interest",More,"Less than 150,000 Rwf",The same,Multiple businesses or investments,1,1,0,1,1,25-32 years,Urban,Secondary education
+211,Female,"105,000 Rwf",The same,"More than 150,000 Rwf",More,Multiple businesses or investments,0,0,1,0,1,18-24 years,Urban,Secondary education
+212,Male,"105,000 Rwf",The same,"Less than 150,000 Rwf",Less,Single business or investment,0,0,0,0,0,18-24 years,Urban,Primary/no formal education
+213,Male,"105,000 Rwf",More,"Less than 150,000 Rwf",The same,Single business or investment,0,1,0,1,0,18-24 years,Urban,Primary/no formal education
+214,Male,"100,000 plus 3% interest",More,"Less than 150,000 Rwf",More,Multiple businesses or investments,1,1,0,0,1,18-24 years,Urban,Primary/no formal education
+215,Male,"100,000 plus 3% interest",More,"Less than 150,000 Rwf",The same,Multiple businesses or investments,1,1,0,1,1,25-32 years,Urban,Secondary education
+216,Female,I don’t know,I don’t know,"Less than 150,000 Rwf",Less,Single business or investment,0,0,0,0,0,18-24 years,Urban,Tertiary education
+217,Male,"105,000 Rwf",More,"More than 150,000 Rwf",The same,Single business or investment,0,1,1,1,0,18-24 years,Urban,Primary/no formal education
+218,Female,I don’t know,More,"More than 150,000 Rwf",More,Multiple businesses or investments,0,1,1,0,1,18-24 years,Urban,Tertiary education
+219,Female,"100,000 plus 3% interest",More,"More than 150,000 Rwf",The same,Multiple businesses or investments,1,1,1,1,1,25-32 years,Urban,Secondary education
+220,Male,"100,000 plus 3% interest",More,"Less than 150,000 Rwf",Less,Multiple businesses or investments,1,1,0,0,1,25-32 years,Urban,Secondary education
+221,Male,"100,000 plus 3% interest",More,"More than 150,000 Rwf",Less,Single business or investment,1,1,1,0,0,25-32 years,Urban,Secondary education
+222,Male,"105,000 Rwf",More,"More than 150,000 Rwf",More,Multiple businesses or investments,0,1,1,0,1,25-32 years,Urban,Secondary education
+223,Male,"100,000 plus 3% interest",More,"More than 150,000 Rwf",More,Multiple businesses or investments,1,1,1,0,1,18-24 years,Urban,Tertiary education
+224,Female,"105,000 Rwf",More,"More than 150,000 Rwf",More,Multiple businesses or investments,0,1,1,0,1,18-24 years,Urban,Secondary education
+225,Male,"100,000 plus 3% interest",The same,"More than 150,000 Rwf",I don’t know,Multiple businesses or investments,1,0,1,0,1,18-24 years,Urban,Secondary education
+226,Male,"100,000 plus 3% interest",The same,"Less than 150,000 Rwf",Less,Multiple businesses or investments,1,0,0,0,1,18-24 years,Urban,Primary/no formal education
+227,Female,"100,000 plus 3% interest",More,"More than 150,000 Rwf",More,Single business or investment,1,1,1,0,0,18-24 years,Urban,Secondary education
+228,Female,Skip,More,"More than 150,000 Rwf",More,Skip,0,1,1,0,0,25-32 years,Urban,Secondary education
+229,Female,"105,000 Rwf",More,"More than 150,000 Rwf",More,Single business or investment,0,1,1,0,0,25-32 years,Rural,Primary/no formal education
+230,Male,"100,000 plus 3% interest",More,"More than 150,000 Rwf",The same,Multiple businesses or investments,1,1,1,1,1,18-24 years,Urban,Secondary education
+231,Male,"105,000 Rwf",I don’t know,I don’t know,More,Single business or investment,0,0,0,0,0,25-32 years,Urban,Secondary education
+232,Male,Skip,The same,Skip,Less,Single business or investment,0,0,0,0,0,25-32 years,Urban,Primary/no formal education
+233,Male,"100,000 plus 3% interest",The same,"Less than 150,000 Rwf",The same,Multiple businesses or investments,1,0,0,1,1,25-32 years,Urban,Secondary education
+234,Female,I don’t know,I don’t know,"More than 150,000 Rwf",Less,Multiple businesses or investments,0,0,1,0,1,25-32 years,Urban,Secondary education
+235,Male,"105,000 Rwf",More,"Less than 150,000 Rwf",The same,Single business or investment,0,1,0,1,0,25-32 years,Urban,Primary/no formal education
+236,Male,"100,000 plus 3% interest",More,"More than 150,000 Rwf",The same,Multiple businesses or investments,1,1,1,1,1,25-32 years,Urban,Secondary education
+237,Male,"105,000 Rwf",More,"More than 150,000 Rwf",Less,Single business or investment,0,1,1,0,0,18-24 years,Urban,Secondary education
+238,Male,"100,000 plus 3% interest",More,"Less than 150,000 Rwf",The same,Multiple businesses or investments,1,1,0,1,1,25-32 years,Urban,Secondary education
+239,Male,"100,000 plus 3% interest",More,"More than 150,000 Rwf",The same,Multiple businesses or investments,1,1,1,1,1,18-24 years,Urban,Secondary education
+240,Male,"100,000 plus 3% interest",More,"More than 150,000 Rwf",Less,Multiple businesses or investments,1,1,1,0,1,25-32 years,Urban,Secondary education
+241,Female,"105,000 Rwf",More,"More than 150,000 Rwf",Less,Single business or investment,0,1,1,0,0,25-32 years,Urban,Secondary education
+242,Male,"105,000 Rwf",More,"More than 150,000 Rwf",Less,Single business or investment,0,1,1,0,0,25-32 years,Urban,Primary/no formal education
+243,Male,"100,000 plus 3% interest",More,"More than 150,000 Rwf",Less,Single business or investment,1,1,1,0,0,25-32 years,Urban,Secondary education
+244,Female,"100,000 plus 3% interest",More,"More than 150,000 Rwf",More,Multiple businesses or investments,1,1,1,0,1,18-24 years,Urban,Secondary education
+245,Male,"100,000 plus 3% interest",More,"More than 150,000 Rwf",The same,Multiple businesses or investments,1,1,1,1,1,25-32 years,Urban,Secondary education
+246,Female,"105,000 Rwf",More,"More than 150,000 Rwf",More,Single business or investment,0,1,1,0,0,25-32 years,Rural,Primary/no formal education
+247,Male,"105,000 Rwf",More,"More than 150,000 Rwf",Less,Single business or investment,0,1,1,0,0,18-24 years,Urban,Primary/no formal education
+248,Female,"105,000 Rwf",I don’t know,"More than 150,000 Rwf",The same,Multiple businesses or investments,0,0,1,1,1,25-32 years,Rural,Primary/no formal education
+249,Male,"105,000 Rwf",More,"More than 150,000 Rwf",The same,Multiple businesses or investments,0,1,1,1,1,25-32 years,Urban,Primary/no formal education
+250,Female,"105,000 Rwf",The same,"More than 150,000 Rwf",More,Single business or investment,0,0,1,0,0,25-32 years,Urban,Tertiary education
+251,Male,"105,000 Rwf",Skip,"More than 150,000 Rwf",The same,Multiple businesses or investments,0,0,1,1,1,18-24 years,Urban,Secondary education
+252,Male,"100,000 plus 3% interest",More,"More than 150,000 Rwf",The same,Single business or investment,1,1,1,1,0,25-32 years,Urban,Secondary education
+253,Male,"100,000 plus 3% interest",The same,"More than 150,000 Rwf",The same,Multiple businesses or investments,1,0,1,1,1,18-24 years,Urban,Secondary education
+254,Female,"100,000 plus 3% interest",More,"More than 150,000 Rwf",The same,Multiple businesses or investments,1,1,1,1,1,25-32 years,Urban,Secondary education
+255,Male,"105,000 Rwf",More,"More than 150,000 Rwf",The same,Single business or investment,0,1,1,1,0,18-24 years,Urban,Tertiary education
+256,Female,"100,000 plus 3% interest",The same,I don’t know,The same,I don’t know,1,0,0,1,0,25-32 years,Urban,Tertiary education
+257,Female,I don’t know,I don’t know,I don’t know,More,Multiple businesses or investments,0,0,0,0,1,18-24 years,Urban,Secondary education
+258,Female,"100,000 plus 3% interest",The same,"More than 150,000 Rwf",The same,Multiple businesses or investments,1,0,1,1,1,25-32 years,Urban,Secondary education
+259,Female,"100,000 plus 3% interest",The same,"More than 150,000 Rwf",The same,Multiple businesses or investments,1,0,1,1,1,18-24 years,Urban,Secondary education
+260,Female,Skip,Skip,I don’t know,I don’t know,I don’t know,0,0,0,0,0,25-32 years,Urban,Secondary education
+261,Female,"100,000 plus 3% interest",The same,"More than 150,000 Rwf",Less,Single business or investment,1,0,1,0,0,18-24 years,Urban,Primary/no formal education
+262,Male,"100,000 plus 3% interest",More,"Less than 150,000 Rwf",More,Multiple businesses or investments,1,1,0,0,1,25-32 years,Urban,Primary/no formal education
+263,Female,"100,000 plus 3% interest",More,"More than 150,000 Rwf",The same,Single business or investment,1,1,1,1,0,25-32 years,Urban,Secondary education
+264,Female,"105,000 Rwf",More,"More than 150,000 Rwf",More,Multiple businesses or investments,0,1,1,0,1,25-32 years,Urban,Primary/no formal education
+265,Female,"100,000 plus 3% interest",More,"More than 150,000 Rwf",The same,Single business or investment,1,1,1,1,0,25-32 years,Urban,Secondary education
+266,Female,I don’t know,I don’t know,I don’t know,I don’t know,I don’t know,0,0,0,0,0,25-32 years,Urban,Secondary education
+267,Female,"105,000 Rwf",I don’t know,"More than 150,000 Rwf",More,Multiple businesses or investments,0,0,1,0,1,18-24 years,Urban,Secondary education
+268,Male,"100,000 plus 3% interest",More,"More than 150,000 Rwf",Less,Multiple businesses or investments,1,1,1,0,1,25-32 years,Urban,Secondary education
+269,Female,I don’t know,I don’t know,"More than 150,000 Rwf",I don’t know,Multiple businesses or investments,0,0,1,0,1,25-32 years,Urban,Primary/no formal education
+270,Female,I don’t know,More,"More than 150,000 Rwf",I don’t know,Single business or investment,0,1,1,0,0,25-32 years,Urban,Secondary education
+271,Female,Skip,Skip,Skip,More,Single business or investment,0,0,0,0,0,25-32 years,Urban,Tertiary education
+272,Female,I don’t know,More,"More than 150,000 Rwf",Less,Single business or investment,0,1,1,0,0,18-24 years,Urban,Tertiary education
+273,Female,"100,000 plus 3% interest",More,"More than 150,000 Rwf",More,Multiple businesses or investments,1,1,1,0,1,18-24 years,Urban,Secondary education
+274,Male,"100,000 plus 3% interest",More,"More than 150,000 Rwf",The same,Single business or investment,1,1,1,1,0,25-32 years,Urban,Primary/no formal education
+275,Male,"100,000 plus 3% interest",More,"More than 150,000 Rwf",The same,Single business or investment,1,1,1,1,0,25-32 years,Urban,Primary/no formal education
+276,Female,"105,000 Rwf",The same,"More than 150,000 Rwf",The same,Multiple businesses or investments,0,0,1,1,1,18-24 years,Urban,Secondary education
+277,Female,"105,000 Rwf",More,"More than 150,000 Rwf",More,Multiple businesses or investments,0,1,1,0,1,18-24 years,Urban,Secondary education
+278,Female,"105,000 Rwf",The same,"More than 150,000 Rwf",The same,Single business or investment,0,0,1,1,0,25-32 years,Urban,Tertiary education
+279,Female,"105,000 Rwf",The same,Skip,The same,Multiple businesses or investments,0,0,0,1,1,25-32 years,Urban,Tertiary education
+280,Female,"105,000 Rwf",More,"More than 150,000 Rwf",More,Single business or investment,0,1,1,0,0,18-24 years,Urban,Secondary education
+281,Female,"105,000 Rwf",The same,"More than 150,000 Rwf",The same,Single business or investment,0,0,1,1,0,18-24 years,Urban,Secondary education
+282,Female,Skip,Skip,Skip,Skip,Skip,0,0,0,0,0,18-24 years,Urban,Secondary education
+283,Female,"100,000 plus 3% interest",More,"More than 150,000 Rwf",More,Multiple businesses or investments,1,1,1,0,1,25-32 years,Urban,Tertiary education
+284,Female,"105,000 Rwf",I don’t know,"More than 150,000 Rwf",More,Multiple businesses or investments,0,0,1,0,1,25-32 years,Rural,Tertiary education
+285,Female,"100,000 plus 3% interest",More,"More than 150,000 Rwf",The same,Multiple businesses or investments,1,1,1,1,1,18-24 years,Urban,Secondary education
+286,Female,"105,000 Rwf",More,"More than 150,000 Rwf",More,Multiple businesses or investments,0,1,1,0,1,18-24 years,Urban,Secondary education
+287,Female,"105,000 Rwf",More,"More than 150,000 Rwf",The same,Single business or investment,0,1,1,1,0,25-32 years,Urban,Secondary education
+288,Female,"100,000 plus 3% interest",The same,"Less than 150,000 Rwf",The same,Multiple businesses or investments,1,0,0,1,1,18-24 years,Urban,Secondary education
+289,Female,"100,000 plus 3% interest",More,"More than 150,000 Rwf",The same,Multiple businesses or investments,1,1,1,1,1,18-24 years,Urban,Secondary education
+290,Male,"105,000 Rwf",More,"More than 150,000 Rwf",More,Multiple businesses or investments,0,1,1,0,1,25-32 years,Urban,Tertiary education
+291,Male,"105,000 Rwf",More,"More than 150,000 Rwf",More,Single business or investment,0,1,1,0,0,25-32 years,Urban,Tertiary education
+292,Male,"100,000 plus 3% interest",More,"More than 150,000 Rwf",Less,Multiple businesses or investments,1,1,1,0,1,18-24 years,Rural,Tertiary education
+293,Male,I don’t know,More,"More than 150,000 Rwf",The same,Multiple businesses or investments,0,1,1,1,1,18-24 years,Urban,Tertiary education
+294,Male,"105,000 Rwf",More,"More than 150,000 Rwf",The same,Multiple businesses or investments,0,1,1,1,1,18-24 years,Urban,Tertiary education
+295,Male,"105,000 Rwf",More,"More than 150,000 Rwf",More,Multiple businesses or investments,0,1,1,0,1,25-32 years,Urban,Tertiary education
+296,Female,"105,000 Rwf",More,"More than 150,000 Rwf",The same,Multiple businesses or investments,0,1,1,1,1,18-24 years,Urban,Tertiary education
+297,Male,I don’t know,More,"More than 150,000 Rwf",More,Multiple businesses or investments,0,1,1,0,1,18-24 years,Rural,Tertiary education
+298,Male,"100,000 plus 3% interest",More,"More than 150,000 Rwf",The same,Multiple businesses or investments,1,1,1,1,1,25-32 years,Rural,Tertiary education
+299,Female,"100,000 plus 3% interest",More,"More than 150,000 Rwf",The same,Multiple businesses or investments,1,1,1,1,1,25-32 years,Rural,Tertiary education
